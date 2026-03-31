@@ -1,0 +1,5 @@
+In this blog, i am going to reveal how to connect EC2 Instance with putty. For this we have to launch Instance with key-pair (PEM).
+
+So first install putty in your windows system from this link https://www.putty.org/
+
+PuTTY is a free software that lets you securely connect to a remote computer over the internet.
